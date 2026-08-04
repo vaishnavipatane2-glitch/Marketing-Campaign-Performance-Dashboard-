@@ -4,7 +4,7 @@
 An interactive Power BI dashboard developed to analyse and monitor marketing campaign performance. The dashboard provides actionable insights into campaign effectiveness by tracking key performance indicators (KPIs), comparing campaign types, analysing target audiences, and visualizing geographic performance.
 
 ## 📸 Dashboard Preview
-![Marketing Campaign Dashboard](dashboard.png)
+![Marketing Campaign Dashboard](Dashboard.png)
 
 ## 🎯 Project Objective
 The objective of this project is to analyse marketing campaign data and help businesses evaluate campaign performance through interactive visualizations. The dashboard enables users to identify high-performing campaigns, understand customer segments, monitor ROI, and support data-driven marketing decisions.
